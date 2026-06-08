@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="hr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shop - Leonardo Stankić</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- HEADER -->
+    <header>
+        <div class="container">
+            <h1>Leonardo Stankić</h1>
+            <nav>
+                <a href="index.html" class="nav-link">Početna</a>
+                <a href="portfolio.html" class="nav-link">Portfolio</a>
+                <a href="shop.html" class="nav-link active">Shop</a>
+                <a href="kontakt.html" class="nav-link">Kontakt</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero">
+        <div class="container">
+            <h2>Fotografski Paketi</h2>
+            <p>Odaberite paket koji najbolje odgovara Vašim potrebama</p>
+        </div>
+    </section>
+
+<section id="shop">
+    <div class="container">
+        <h2>Moji Fotografski Paketi</h2>
+        
+        <div class="grid">
+            <div class="card">
+                <h3>Portretna Sesija</h3>
+                <p>Cijena: 350 €</p>
+                <p>2 sata fotografiranja + 50+ retuširanih fotografija</p>
+                <button class="btn" onclick="addToCart('Portretna Sesija', 350)">Dodaj u Košaricu</button>
+            </div>
+            
+            <div class="card">
+                <h3>Obiteljska Fotografija</h3>
+                <p>Cijena: 450 €</p>
+                <p>3 sata fotografiranja + 80+ fotografija + 10 printova</p>
+                <button class="btn" onclick="addToCart('Obiteljska Fotografija', 450)">Dodaj u Košaricu</button>
+            </div>
+            
+            <div class="card">
+                <h3>Vjenčanje - Osnovno</h3>
+                <p>Cijena: 1200 €</p>
+                <p>8 sati prikaza + 400+ fotografija + foto album</p>
+                <button class="btn" onclick="addToCart('Vjenčanje osnovno', 1200)">Dodaj u Košaricu</button>
+            </div>
+            
+            <div class="card">
+                <h3>Vjenčanje - Premium</h3>
+                <p>Cijena: 1800 €</p>
+                <p>10+ sati, dva fotografa, kompletna usluga</p>
+                <button class="btn" onclick="addToCart('Vjenčanje premium', 1800)">Dodaj u Košaricu</button>
+            </div>
+            
+            <div class="card">
+                <h3>Eventi</h3>
+                <p>Cijena: 500 €</p>
+                <p>4 sata fotografiranja + 150+ fotografija + video highlights</p>
+                <button class="btn" onclick="addToCart('Eventi', 500)">Dodaj u Košaricu</button>
+            </div>
+            
+            <div class="card">
+                <h3>Custom Paket</h3>
+                <p>Dogovori se</p>
+                <p>Prilagođena ponuda prema vašim željama, javite nam se putem kontakt stranice. </p>
+            </div>
+        </div>
+        
+        <!-- Ostatak shop sekcije, npr. košarica, ostaje isti -->
+    </div>
+</section>
+    <!-- KOŠARICA -->
+    <section>
+        <div class="container">
+            <h2>🛒 Vaša Košarica</h2>
+            <div class="cart-container">
+                <div class="cart-items" id="cartItems">
+                    <div class="cart-empty">Košarica je prazna</div>
+                </div>
+                <div class="cart-summary">
+                    <h3>Sažetak Narudžbe</h3>
+                    <div class="summary-row">
+                        <span>Broj stavki:</span>
+                        <strong id="cartCount">0</strong>
+                    </div>
+                    <div class="summary-row">
+                        <span>Broj paketa:</span>
+                        <strong id="cartQuantity">0</strong>
+                    </div>
+                    <div class="summary-total">
+                        Ukupno: <span id="cartTotal">0 €</span>
+                    </div>
+                    <a href="kontakt.html" class="btn" style="width: 100%; text-align: center; display: block;">Nastavi na Kontakt</a>
+                    <button class="btn btn-secondary" onclick="clearCart()" style="width: 100%; margin-top: 0.5rem;">Očisti Košaricu</button>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- FOOTER -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Leonardo Stankić. Sve fotografije i sadržaj su zaštićeni autorskim pravima.</p>
+            <p style="margin-top: 1rem; font-size: 0.9rem;">
+                <a href="https://facebook.com/" target="_blank" rel="noopener noreferrer">Facebook</a> |
+                <a href="https://instagram.com/king.of.focus.2304" target="_blank" rel="noopener noreferrer">Instagram</a>
+                <br/>
+                <br/>
+                <a href="#">Politika privatnosti</a> |
+                <a href="#">Uvjeti korištenja</a> |
+            </p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

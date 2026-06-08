@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="hr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio - Leonardo Stankić</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- HEADER -->
+    <header>
+        <div class="container">
+            <h1>📷 Leonardo Stankić</h1>
+            <nav>
+                <a href="index.html" class="nav-link">Početna</a>
+                <a href="portfolio.html" class="nav-link active">Portfolio</a>
+                <a href="shop.html" class="nav-link">Shop</a>
+                <a href="kontakt.html" class="nav-link">Kontakt</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero">
+        <div class="container">
+            <h2>PORTFOLIO.</h2>
+            <p>Pregledaj moja djela.</p>
+        </div>
+    </section>
+
+    <!-- PORTFOLIO -->
+    <section id="portfolio">
+        <div class="container">
+            <h2>Portfolio</h2>
+            
+            <!-- FILTERI -->
+            <div class="filters">
+                <button class="filter-btn active" onclick="filterPortfolio('sve')">Svi radovi</button>
+                <button class="filter-btn" onclick="filterPortfolio('portreti')">Portreti</button>
+                <button class="filter-btn" onclick="filterPortfolio('pejzazi')">Pejzaži</button>
+                <button class="filter-btn" onclick="filterPortfolio('eventi')">Eventi</button>
+            </div>
+
+            <!-- RADOVI - DIREKTNO U HTML-U SA SLIKAMA -->
+            <div class="grid">
+                <!-- PORTRETI -->
+                <div class="card" data-category="portreti">
+                    <img src="slike/portret_1.jpg" alt="Korporativni Portreti" class="card-img">
+                    <span class="card-category">Portreti</span>
+                    <h3>Umjetnički Portreti</h3>
+                    <p>Fotografije koje se osjete, a ne samo vide</p>
+                </div>
+
+                <div class="card" data-category="portreti">
+                    <img src="slike/portret_2.jpg" alt="Obiteljska Fotografija" class="card-img">
+                    <span class="card-category">Portreti</span>
+                    <h3>Fotografija ljubimaca</h3>
+                    <p>Vaš najbolji prijatelj u najboljem svjetlu</p>
+                </div>
+
+                <div class="card" data-category="portreti">
+                    <img src="slike/portret_3.jpg" alt="Beauty Portreti" class="card-img">
+                    <span class="card-category">Portreti</span>
+                    <h3>Beauty Portreti</h3>
+                    <p>Profesionalna beauty fotografija s premium osvjetljenjem</p>
+                </div>
+
+                <!-- PEJZAŽI -->
+                <div class="card" data-category="pejzazi">
+                    <img src="slike/pejzaz_1.jpg" alt="Zalazak Sunca" class="card-img">
+                    <span class="card-category">Pejzaž</span>
+                    <h3>Zalazak Sunca</h3>
+                    <p>Magični moment zalaska sunca iz idealne lokacije</p>
+                </div>
+
+                <div class="card" data-category="pejzazi">
+                    <img src="slike/pejzaz_3.jpg" alt="Astrofotografija" class="card-img">
+                    <span class="card-category">Pejzaž</span>
+                    <h3>Posebne lokacije</h3>
+                    <p>Spektakularna fotografija prirode koja ostavlja bez daha</p>
+                </div>
+
+                <div class="card" data-category="pejzazi">
+                    <img src="slike/pejzaz_2.jpg" alt="Planinski Pejzaž" class="card-img">
+                    <span class="card-category">Pejzaž</span>
+                    <h3>Planinski Pejzaž</h3>
+                    <p>Dramatizirajući krajolik planinskog masiva</p>
+                </div>
+
+                <!-- EVENTI -->
+                <div class="card" data-category="eventi">
+                    <img src="slike/event_1.jpg" alt="Vjenčanja" class="card-img">
+                    <span class="card-category">Eventi</span>
+                    <h3>Vjenčanja</h3>
+                    <p>Dokumentarna fotografija vjenčanja od posebnih momenata i emocija</p>
+                </div>
+
+                <div class="card" data-category="eventi">
+                    <img src="slike/event_2.jpg" alt="Rođendani" class="card-img">
+                    <span class="card-category">eventi</span>
+                    <h3>Koncert</h3>
+                    <p>Prirodne i spontane fotografije proslava, i ludila</p>
+                </div>
+
+                <div class="card" data-category="eventi">
+                    <img src="slike/event_3.jpg" alt="Korporativni Eventi" class="card-img">
+                    <span class="card-category">Eventi</span>
+                    <h3>Razni Eventi</h3>
+                    <p>Profesionalna dokumentacija raznih događaja</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Leonardo Stankić. Sve fotografije i sadržaj su zaštićeni autorskim pravima.</p>
+            <p style="margin-top: 1rem; font-size: 0.9rem;">
+                <a href="#">Politika privatnosti</a> | 
+                <a href="#">Uvjeti korištenja</a>
+            </p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        // FILTER FUNKCIONALNOST - CSS BASED (BEZ RENDER-A)
+        function filterPortfolio(category) {
+            const cards = document.querySelectorAll('.card');
+            
+            cards.forEach(card => {
+                if (category === 'sve' || card.getAttribute('data-category') === category) {
+                    card.style.display = 'block';
+                } else {
+                    card.style.display = 'none';
+                }
+            });
+
+            // AŽURIRAJ AKTIVNI GUMB
+            document.querySelectorAll('.filter-btn').forEach(btn => btn.classList.remove('active'));
+            event.target.classList.add('active');
+        }
+    </script>
+</body>
+</html>

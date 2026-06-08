@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="hr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Kontakt - Leonardo Stankić</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- HEADER -->
+    <header>
+        <div class="container">
+            <h1>Leonardo Stankić</h1>
+            <nav>
+                <a href="index.html" class="nav-link">Početna</a>
+                <a href="portfolio.html" class="nav-link">Portfolio</a>
+                <a href="shop.html" class="nav-link">Shop</a>
+                <a href="kontakt.html" class="nav-link active">Kontakt</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero">
+        <div class="container">
+            <h2>Kontaktiraj me!</h2>
+            <p>Slobodno pošalji poruku, rado ću čuti tvoju ideju.</p>
+        </div>
+    </section>
+
+    <!-- KONTAKT INFO -->
+    <section>
+        <div class="container">
+            <h2>INFORMACIJE</h2>
+            <div class="grid">
+                <div class="card">
+                    <h3>📧 Email</h3>
+                    <p><a href="mailto:leonardo@fotografija.hr">leonardo@fotografija.hr</a></p>
+                    <p style="font-size: 0.9rem; color: #999;">Odgovaram u roku od 24 sata</p>
+                </div>
+                <div class="card">
+                    <h3>📞 Telefon</h3>
+                    <p><a href="tel:+385919195152">+385 91 919 5152</a></p>
+                    <p style="font-size: 0.9rem; color: #999;">Ponedjeljak - Petak: 09:00-18:00</p>
+                </div>
+                <div class="card">
+                    <h3>📍 Lokacija</h3>
+                    <p>Rijeka, Hrvatska</p>
+                    <p style="font-size: 0.9rem; color: #999;">Dostupan po cijeloj Hrvatskoj</p>
+                </div>
+                <div class="card">
+                    <h3>⏰ Radno Vrijeme</h3>
+                    <p>Ponedjeljak - Nedjelja: 08:00 - 20:00</p>
+                    <p style="font-size: 0.9rem; color: #999;">Fleksibilan raspored</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- KONTAKT FORMA -->
+    <section class="contact-form-section">
+        <div class="container">
+            <h2>POŠALJI MI PORUKU</h2>
+            <form id="contactForm" onsubmit="sendMessage(event)" class="contact-form">
+                <div class="form-group">
+                    <label for="name">Ime i Prezime *</label>
+                    <input type="text" id="name" name="name" placeholder="Upiši tvoje ime" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email Adresa *</label>
+                    <input type="email" id="email" name="email" placeholder="tvoj@email.com" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="phone">Telefonski Broj</label>
+                    <input type="tel" id="phone" name="phone" placeholder="+385 91 234 567">
+                </div>
+
+                <div class="form-group">
+                    <label for="service">Vrsta Usluge *</label>
+                    <select id="service" name="service" required>
+                        <option value="">Odaberi vrstu usluge</option>
+                        <option value="Portretna Sesija">Portretna sesija</option>
+                        <option value="Obiteljska Fotografija">Obiteljska Fotografija</option>
+                        <option value="Vjenčanje - Osnovno">Vjenčanje - Osnovno</option>
+                        <option value="Vjenčanje - Premium">Vjenčanje - Premium</option>
+                        <option value="Event Dokumentacija">Event fotografija</option>
+                        <option value="Custom Paket">Custom Paket</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="date">Poželjni Datum Sesije</label>
+                    <input type="date" id="date" name="date">
+                </div>
+
+                <div class="form-group">
+                    <label for="message">Poruka *</label>
+                    <textarea id="message" name="message" placeholder="Detaljno opiši tvoje potrebe..." required></textarea>
+                </div>
+
+                <button type="submit" class="btn" style="width: 100%;">Pošalji Poruku</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="faq-section">
+        <div class="container">
+            <h2>Često postavljena pitanja:</h2>
+            <div class="grid">
+                <div class="card">
+                    <h3>Kada ste dostupni?</h3>
+                    <p>Dostupan sam tijekom cijele godine. Preporučujem rezervaciju 2-3 tjedna unaprijed, ali za hitne slučajeve mogu pokušati pronaći rješenje.</p>
+                </div>
+
+                <div class="card">
+                    <h3>Trebam li platiti depozit?</h3>
+                    <p>Da, za sve sesije traži se 30% depozita pri rezervaciji. Ostatak se plaća na dan sesije. Depozit se vraća ako otkažete 2+ tjedna unaprijed.</p>
+                </div>
+
+                <div class="card">
+                    <h3>Koliko trajaje obrada fotografija?</h3>
+                    <p>Tipično, fotografije su dostupne 5-10 dana nakon sesije. Za vjenčanja do 3 tjedna. Sve fotografije se dostavljaju digitalno.</p>
+                </div>
+
+                <div class="card">
+                    <h3>Mogu li koristiti fotografije na društvenim mrežama?</h3>
+                    <p>Naravno! Sve fotografije su Vaše. Mogu koristiti nekoliko fotografija za svoj portfolio uz Vašu dozvolu.</p>
+                </div>
+
+                <div class="card">
+                    <h3>Radite li izvan Hrvatske?</h3>
+                    <p>Da, dostupan sam za međunarodne projekte. Putni troškovi i smještaj se dodaju na osnovnu cijenu.</p>
+                </div>
+
+                <div class="card">
+                    <h3>Kaj ako nisam zadovoljan?</h3>
+                    <p>Tijekom sesije surađujemo za najbolje rezultate. Ako niste zadovoljni, mogu dodatno obraditi fotografije ili razmotriti povrat depozita.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Leonardo Stankić. Sve fotografije i sadržaj su zaštićeni autorskim pravima.</p>
+            <p style="margin-top: 1rem; font-size: 0.9rem;">
+                <a href="https://facebook.com/" target="_blank" rel="noopener noreferrer">Facebook</a> |
+                <a href="https://instagram.com/king.of.focus.2304" target="_blank" rel="noopener noreferrer">Instagram</a>
+                <br/>
+                <br/>
+                <a href="#">Politika privatnosti</a> |
+                <a href="#">Uvjeti korištenja</a> |
+            </p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
